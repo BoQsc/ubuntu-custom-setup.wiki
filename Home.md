@@ -1,13 +1,13 @@
 Welcome to the ubuntu-custom-setup wiki!
 
-[1]: https://en.wikipedia.org/wiki/Windowing_system ""
+[Windowing system]: https://en.wikipedia.org/wiki/Windowing_system ""
 [2]: https://en.wikipedia.org/wiki/List_of_widget_toolkits#High-level_widget_toolkits "also known as  &#13; Default Graphical Toolkit &#13; Graphical library"
 [3]: https://en.wikipedia.org/wiki/Comparison_of_X_Window_System_desktop_environments#Technical_elements_of_a_desktop_environment ""
 
 
 
 
-* **[Window system][1]**: X_Window_System
+* **[Windowing system][Windowing system]**: X_Window_System
   * **[Widget toolkit][2]**: The GIMP Toolkit (GTK+) 
     * **[Desktop Environment][3]**: Gnome Desktop Environment (gde)
       * **Display server** -> X.Org Server
