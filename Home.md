@@ -1,7 +1,5 @@
 Welcome to the ubuntu-custom-setup wiki!
 
-**The quick brown [fox][1], jumped over the lazy [dog][2].**
-
 [1]: https://en.wikipedia.org/wiki/Windowing_system ""
 [2]: https://en.wikipedia.org/wiki/List_of_widget_toolkits#High-level_widget_toolkits "also known as  Default Graphical Toolkit"
 [3]: https://en.wikipedia.org/wiki/Comparison_of_X_Window_System_desktop_environments#Technical_elements_of_a_desktop_environment ""
