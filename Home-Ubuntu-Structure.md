@@ -14,6 +14,10 @@ Welcome to the ubuntu-custom-setup wiki!
 [Widget toolkit]: https://en.wikipedia.org/wiki/List_of_widget_toolkits#High-level_widget_toolkits "also known as  &#13; Default Graphical Toolkit &#13; Graphical library"
 [Desktop Environment]: https://en.wikipedia.org/wiki/Comparison_of_X_Window_System_desktop_environments#Technical_elements_of_a_desktop_environment ""
 
+
+***
+
+
 # X.Org_Server
 > <img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/The_Linux_Graphics_Stack_and_glamor.svg" alt="Spread Ubuntu" height="300">
 
