@@ -15,7 +15,7 @@ Welcome to the ubuntu-custom-setup wiki!
 [Desktop Environment]: https://en.wikipedia.org/wiki/Comparison_of_X_Window_System_desktop_environments#Technical_elements_of_a_desktop_environment ""
 
 
-> <img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/The_Linux_Graphics_Stack_and_glamor.svg" alt="Spread Ubuntu" height="200">
+> <img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/The_Linux_Graphics_Stack_and_glamor.svg" alt="Spread Ubuntu" height="300">
 
 > https://en.wikipedia.org/wiki/X.Org_Server#Glamor
 
