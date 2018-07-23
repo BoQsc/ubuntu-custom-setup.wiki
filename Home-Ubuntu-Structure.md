@@ -26,3 +26,7 @@ Welcome to the ubuntu-custom-setup wiki!
 # Layers of the graphical user interface
 > ![](https://upload.wikimedia.org/wikipedia/commons/9/95/Schema_of_the_layers_of_the_graphical_user_interface.svg)
 > > Image Source: _https://en.wikipedia.org/wiki/Graphical_user_interface_
+
+# Ubuntu Features
+![](https://kshwetabh.files.wordpress.com/2008/10/ubuntufeatures.png)
+> > Image Source: _https://kshwetabh.wordpress.com/2008/10/26/ubuntu-not-just-another-linux-variant/_
