@@ -1,6 +1,6 @@
 Welcome to the ubuntu-custom-setup wiki!
 
-![](http://spreadubuntu.org/files/ubuntu_p.png)
+<img src="http://spreadubuntu.org/files/ubuntu_p.png" alt="Smiley face" height="120">
 ---
 
 [Windowing system]: https://en.wikipedia.org/wiki/Windowing_system ""
