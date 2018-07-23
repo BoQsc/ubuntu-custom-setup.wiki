@@ -1,5 +1,7 @@
 Welcome to the ubuntu-custom-setup wiki!
 
+![](http://spreadubuntu.org/files/ubuntu_p.png)
+
 [Windowing system]: https://en.wikipedia.org/wiki/Windowing_system ""
 [Widget toolkit]: https://en.wikipedia.org/wiki/List_of_widget_toolkits#High-level_widget_toolkits "also known as  &#13; Default Graphical Toolkit &#13; Graphical library"
 [Desktop Environment]: https://en.wikipedia.org/wiki/Comparison_of_X_Window_System_desktop_environments#Technical_elements_of_a_desktop_environment ""
