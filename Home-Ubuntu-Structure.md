@@ -21,4 +21,4 @@ Welcome to the ubuntu-custom-setup wiki!
 
 # Layers of the graphical user interface
 > ![](https://upload.wikimedia.org/wikipedia/commons/9/95/Schema_of_the_layers_of_the_graphical_user_interface.svg)
-> > Image Source: _https://en.wikipedia.org/wiki/X.Org_Server#Glamor_
+> > Image Source: _https://en.wikipedia.org/wiki/Graphical_user_interface_
