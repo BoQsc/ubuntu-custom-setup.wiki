@@ -1,6 +1,6 @@
 Welcome to the ubuntu-custom-setup wiki!
 
-<img src="http://spreadubuntu.org/files/ubuntu_p.png" alt="Smiley face" height="120">
+<img src="http://spreadubuntu.org/files/ubuntu_p.png" alt="Spread Ubuntu" height="120">
 
 
 
