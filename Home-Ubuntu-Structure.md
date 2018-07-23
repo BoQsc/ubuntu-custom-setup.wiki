@@ -1,7 +1,6 @@
 Welcome to the ubuntu-custom-setup wiki!
 
 <img src="http://spreadubuntu.org/files/ubuntu_p.png" alt="Smiley face" height="120">
----
 
 [Windowing system]: https://en.wikipedia.org/wiki/Windowing_system ""
 [Widget toolkit]: https://en.wikipedia.org/wiki/List_of_widget_toolkits#High-level_widget_toolkits "also known as  &#13; Default Graphical Toolkit &#13; Graphical library"
