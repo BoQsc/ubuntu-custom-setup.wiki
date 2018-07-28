@@ -3,7 +3,7 @@ Welcome to the ubuntu-custom-setup wiki!
 <img src="http://spreadubuntu.org/files/ubuntu_p.png" alt="Spread Ubuntu" height="120">
 
 
-## Graphical Server 
+## Graphical Server [https://blog.pandorafms.org/gnu-linux/](https://blog.pandorafms.org/gnu-linux/)
  * **[Windowing system][Windowing system]**: X_Window_System
     * **[Widget toolkit][Widget toolkit]**: The GIMP Toolkit (GTK+) 
       * **[Desktop Environment][Desktop Environment]**: Gnome Desktop Environment (gde)
