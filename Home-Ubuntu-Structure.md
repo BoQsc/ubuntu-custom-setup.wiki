@@ -3,12 +3,12 @@ Welcome to the ubuntu-custom-setup wiki!
 <img src="http://spreadubuntu.org/files/ubuntu_p.png" alt="Spread Ubuntu" height="120">
 
 
-
-* **[Windowing system][Windowing system]**: X_Window_System
-  * **[Widget toolkit][Widget toolkit]**: The GIMP Toolkit (GTK+) 
-    * **[Desktop Environment][Desktop Environment]**: Gnome Desktop Environment (gde)
-      * **Display server** -> X.Org Server
-      * **Window manager** -> Gnome Desktop Manager (gdm)
+## Graphical Server 
+ * **[Windowing system][Windowing system]**: X_Window_System
+    * **[Widget toolkit][Widget toolkit]**: The GIMP Toolkit (GTK+) 
+      * **[Desktop Environment][Desktop Environment]**: Gnome Desktop Environment (gde)
+        * **Display server** -> X.Org Server
+        * **Window manager** -> Gnome Desktop Manager (gdm)
 
 [Windowing system]: https://en.wikipedia.org/wiki/Windowing_system ""
 [Widget toolkit]: https://en.wikipedia.org/wiki/List_of_widget_toolkits#High-level_widget_toolkits "also known as  &#13; Default Graphical Toolkit &#13; Graphical library"
