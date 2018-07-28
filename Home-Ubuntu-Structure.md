@@ -1,7 +1,7 @@
 Welcome to the ubuntu-custom-setup wiki!
 
 <img src="http://spreadubuntu.org/files/ubuntu_p.png" alt="Spread Ubuntu" height="120">
-
+https://opensource.com/article/18/5/differences-between-linux-and-unix
 
 ## Graphical Server [https://blog.pandorafms.org/gnu-linux/](https://blog.pandorafms.org/gnu-linux/)
  * **[Windowing system][Windowing system]**: X_Window_System
