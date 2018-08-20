@@ -1,0 +1,18 @@
+# Gnome Dconf
+
+https://askubuntu.com/questions/15262/graphical-editor-for-gsettings-dconf/15438#15438
+
+There's dconf-editor from the dconf-tools package, which is the equivalent to gconf-editor.
+
+To install it, do this command
+
+sudo apt-get install dconf-tools
+
+## Customize Gnome Dash
+
+```
+gsettings set org.gnome.shell.extensions.dash-to-dock show-apps-at-top true
+gsettings set org.gnome.shell.extensions.dash-to-dock show-show-apps-button false
+```
+
+https://medium.com/@amritanshu16/move-show-applications-button-to-top-of-the-dock-in-ubuntu-17-10-5530beeaeef2
