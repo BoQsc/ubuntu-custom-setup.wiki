@@ -17,7 +17,7 @@ gsettings set org.gnome.shell.extensions.dash-to-dock show-show-apps-button fals
 
 https://medium.com/@amritanshu16/move-show-applications-button-to-top-of-the-dock-in-ubuntu-17-10-5530beeaeef2
 
-## Installing Firefox extension for a quick integrantion with Gnome exntensions
+## Installing Firefox extension for a quick integration with Gnome exntensions
 
 https://askubuntu.com/questions/73474/how-to-install-firefox-addon-from-command-line-in-scripts 
 
