@@ -20,3 +20,6 @@ https://medium.com/@amritanshu16/move-show-applications-button-to-top-of-the-doc
 ## Installing Firefox extension for a quick integrantion with Gnome exntensions
 
 https://askubuntu.com/questions/73474/how-to-install-firefox-addon-from-command-line-in-scripts 
+
+## Installing Custom Gnome Taskbar
+https://extensions.gnome.org/extension/584/taskbar/
