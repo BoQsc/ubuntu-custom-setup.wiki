@@ -23,3 +23,12 @@ https://askubuntu.com/questions/73474/how-to-install-firefox-addon-from-command-
 
 ## Installing Custom Gnome Taskbar
 https://extensions.gnome.org/extension/584/taskbar/
+
+#Turning off Gnome Edge Tiling
+https://askubuntu.com/questions/907797/how-to-turn-off-sticky-edges-in-ubuntu-gnome
+
+gsettings set org.gnome.shell.overrides edge-tiling false
+
+#Enable mouse while typing
+gsettings set org.gnome.desktop.peripherals.touchpad disable-while-typing false
+ 
