@@ -4,6 +4,8 @@ https://extensions.gnome.org/extension/949/bottompanel/
 * gsettings list-recursively org.gnome.shell
 * gsettings get org.gnome.shell enabled-extensions
 * gsettings set org.gnome.shell enabled-extensions "['desktop-icons@csoriano']"
+*  gsettings set org.gnome.shell enabled-extensions "['desktop-icons@csoriano', 'test']"
+
 
 
 
