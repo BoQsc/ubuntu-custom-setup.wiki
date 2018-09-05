@@ -38,7 +38,9 @@ https://wiki.gnome.org/Projects/GnomeShell/Extensions/UUIDGuidelines
 # Latest News on GNOME
 https://www.youtube.com/watch?v=ZieRpuT6B3k
 
+# New Examples from the Gnome on Extensions:
 
+https://gitlab.gnome.org/GNOME/gnome-shell-extensions
 
 
 
