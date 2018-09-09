@@ -22,3 +22,9 @@ Use dconf editor to edit gsettings:
 * /org/gnome/desktop/peripherals/mouse speed -1
 * /org/gnome/desktop/peripherals/touchpad
 * /org/gnome/desktop/peripherals/touchpad speed -0.4
+
+## The problem that was detected recently
+
+* After moving towards place you want to click
+* Moving your finger slowly up - will slide the mouse pointer.
+* Thus lead to misclicking 
