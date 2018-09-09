@@ -12,3 +12,10 @@ xinput --watch-props 11
 ## Change Device Accel Profile (274) to zero profile
 xinput --set-prop 11 274 0
 
+
+
+### If problems persist:
+Use dconf editor to edit gsettings:
+
+/org/gnome/desktop/peripherals/mouse
+/org/gnome/desktop/peripherals/touchpad
