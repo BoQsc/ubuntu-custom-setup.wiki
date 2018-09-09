@@ -24,6 +24,7 @@ Use dconf editor to edit gsettings:
 * /org/gnome/desktop/peripherals/touchpad speed -0.4
 
 ## The problem that was detected recently
+### single finger touch sensitivity
 
 * After moving towards place you want to click
 * Moving your finger slowly up - will slide the mouse pointer.
