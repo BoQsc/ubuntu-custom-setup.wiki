@@ -20,3 +20,4 @@ Use dconf editor to edit gsettings:
 /org/gnome/desktop/peripherals/mouse accel-profile flat
 /org/gnome/desktop/peripherals/mouse speed -1
 /org/gnome/desktop/peripherals/touchpad
+/org/gnome/desktop/peripherals/touchpad speed -0.4
