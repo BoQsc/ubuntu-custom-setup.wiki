@@ -17,5 +17,6 @@ xinput --set-prop 11 274 0
 ### If problems persist:
 Use dconf editor to edit gsettings:
 
-/org/gnome/desktop/peripherals/mouse
+/org/gnome/desktop/peripherals/mouse accel-profile flat
+/org/gnome/desktop/peripherals/mouse speed -1
 /org/gnome/desktop/peripherals/touchpad
