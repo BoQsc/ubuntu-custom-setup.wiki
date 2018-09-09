@@ -1,3 +1,5 @@
+## List input devices
+xinput list
 
 ## Device test
 xinput will start tracking mouse movement. 
