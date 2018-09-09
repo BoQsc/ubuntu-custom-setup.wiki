@@ -1,3 +1,4 @@
+# https://help.ubuntu.com/community/SynapticsTouchpad
 ## List input devices
 xinput list
 
