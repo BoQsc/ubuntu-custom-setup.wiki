@@ -12,7 +12,8 @@ xinput --watch-props 11
 ## Change Device Accel Profile (274) to zero profile
 xinput --set-prop 11 274 0
 
-
+## Pressure motion disable http://manpages.ubuntu.com/manpages/bionic/man4/synaptics.4.html
+xinput --set-prop 11 303 0, 0
 
 ### If problems persist:
 Use dconf editor to edit gsettings:
