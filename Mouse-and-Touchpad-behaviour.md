@@ -16,13 +16,13 @@ sudo xinput --set-prop 11 274 0
 ## Pressure motion disable http://manpages.ubuntu.com/manpages/bionic/man4/synaptics.4.html
 xinput --set-prop 11 303 0, 0
 
+more information: https://www.x.org/wiki/Development/Documentation/PointerAcceleration/
+
 # Synaptics Fingers
 * **Default settings:** Synaptics Finger (279):	25, 30, 0
 
 
 
-
-more information: https://www.x.org/wiki/Development/Documentation/PointerAcceleration/
 
 ### If problems persist:
 Use dconf editor to edit gsettings:
