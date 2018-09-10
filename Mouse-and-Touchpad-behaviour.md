@@ -1,3 +1,5 @@
+https://askubuntu.com/questions/20298/how-to-make-xinput-settings-persist-after-devices-are-unplugged-replugged-and/948459#948459
+
 # https://help.ubuntu.com/community/SynapticsTouchpad
 ## List input devices
 xinput list
