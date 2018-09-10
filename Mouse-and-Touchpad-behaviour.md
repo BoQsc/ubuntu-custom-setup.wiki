@@ -10,7 +10,8 @@ xinput will start tracking mouse movement.
 xinput --watch-props 11
 
 ## Change Device Accel Profile (274) to zero profile
-xinput --set-prop 11 274 0
+sudo xinput --set-prop 11 274 0
+* more information: http://yurizubuntu.blogspot.com/2009/10/enhance-pointer-precision-ubuntu.html
 
 ## Pressure motion disable http://manpages.ubuntu.com/manpages/bionic/man4/synaptics.4.html
 xinput --set-prop 11 303 0, 0
