@@ -20,7 +20,7 @@ more information: https://www.x.org/wiki/Development/Documentation/PointerAccele
 
 # Synaptics Fingers
 * **Default settings:** Synaptics Finger (279):	25, 30, 0
-* sudo xinput --set-prop 11 "Synaptics Finger" 3, 3, 0
+* sudo xinput --set-prop 11 "Synaptics Finger" 35, 40, 0
 
 more information: 
 * https://blog.laimbock.com/2014/11/23/howto-fix-a-too-sensitive-touchpad-on-linux/
