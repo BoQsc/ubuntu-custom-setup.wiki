@@ -20,8 +20,9 @@ more information: https://www.x.org/wiki/Development/Documentation/PointerAccele
 
 # Synaptics Fingers
 * **Default settings:** Synaptics Finger (279):	25, 30, 0
-
-
+more information: 
+* https://blog.laimbock.com/2014/11/23/howto-fix-a-too-sensitive-touchpad-on-linux/
+* https://www.x.org/archive/X11R7.5/doc/man/man4/synaptics.4.html
 
 
 ### If problems persist:
