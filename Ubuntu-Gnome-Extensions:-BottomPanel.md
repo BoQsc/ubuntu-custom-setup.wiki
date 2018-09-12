@@ -10,5 +10,8 @@ https://extensions.gnome.org/extension/949/bottompanel/
 https://gist.github.com/okelet/8056cf0d1514c375cbbab152ff2431a1
 
 
+# Another way to reload extension:
+* gnome-shell-extension-tool --reload-extension=RELOAD
+
 # Enable Machine Extensions
 https://help.gnome.org/admin/system-admin-guide/stable/extensions-enable.html.en
