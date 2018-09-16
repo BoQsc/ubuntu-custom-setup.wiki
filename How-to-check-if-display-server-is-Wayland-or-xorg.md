@@ -1,3 +1,6 @@
+https://superuser.com/questions/1226073/xinput-settings-have-no-effect-on-my-mouse-and-or-touchpad-and-are-also-not-pers/1226226#1226226
+
+
 https://wiki.archlinux.org/index.php/xorg
 http://www.fepede.net/blog/2017/04/gnome_shell_extension_xorwayland/
 
