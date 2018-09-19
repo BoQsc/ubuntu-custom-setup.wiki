@@ -32,3 +32,9 @@ EndSection
 Every option except **HorizontalScrolling** gets unchanged according to `xinput --list-props 11`
 
 My guess: All other options are overwritten by some programs after xorg starts up.
+gnome-control-center
+
+```
+gsettings set org.gnome.desktop.peripherals.touchpad speed 1
+```
+
