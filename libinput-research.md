@@ -11,3 +11,22 @@ Section "InputClass"
   Option "AccelSpeed" "0.3"
 EndSection
 ```
+
+## After testing:
+
+```
+Section "InputClass"
+            Identifier "libinput touchpad disable-horiz-scrolling"
+            MatchIsTouchpad "on"
+            MatchDevicePath "/dev/input/event*"
+            MatchDriver "libinput"
+            # here add your option
+            Option "HorizontalScrolling" "0"
+            Option "AccelSpeed" "0.9"
+	    Option "AccelerationNumerator" "6"
+	    Option "AccelerationDenominator" "1"
+	    Option "AccelerationThreshold" "4"
+            Option "AccelSpeed" "-0.5"
+EndSection
+```
+Every option except **HorizontalScrolling** gets unchanged according to xinput --list-props 11
