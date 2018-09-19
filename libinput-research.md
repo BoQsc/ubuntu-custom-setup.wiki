@@ -29,5 +29,6 @@ Section "InputClass"
             Option "AccelSpeed" "-0.5"
 EndSection
 ```
-Every option except **HorizontalScrolling** gets unchanged according to xinput --list-props 11
+Every option except **HorizontalScrolling** gets unchanged according to `xinput --list-props 11`
+
 My guess: All other options are overwritten by some programs after xorg starts up.
