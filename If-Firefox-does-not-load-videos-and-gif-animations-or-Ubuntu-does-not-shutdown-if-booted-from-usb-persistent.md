@@ -7,7 +7,7 @@ https://askubuntu.com/a/173562
 # However, that it's aggressive -- all deb multiverse repos will be added, even those that are for building from src.
 sudo sed -i "/^# deb .* multiverse$/ s/^# //" /etc/apt/sources.list; sudo apt-get update
 
-# To leave those out, add a space after "deb", so we have
+# To leave those out, add a space after "deb", so we have:
 sudo sed -i "/^# deb.*multiverse/ s/^# //" /etc/apt/sources.list; sudo apt-get update
 ```
 Another option available for newer releases of Ubuntu:
