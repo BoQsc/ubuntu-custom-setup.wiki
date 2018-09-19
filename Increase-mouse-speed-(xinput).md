@@ -1,0 +1,1 @@
+https://unix.stackexchange.com/questions/358016/increase-mouse-speed-xinput
