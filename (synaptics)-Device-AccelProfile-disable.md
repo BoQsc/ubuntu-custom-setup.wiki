@@ -17,4 +17,7 @@ Section "InputClass"
             #Option "AccelSpeed" "-1"
 EndSection
 ```
+
+Also remember to disable accel profile on mouse via gsettings. 
+
 http://www.webupd8.org/2016/08/how-to-completely-disable-mouse.html
