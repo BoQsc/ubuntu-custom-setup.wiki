@@ -6,3 +6,7 @@ https://www.b-a.eu/p496246/nesiojamo-kompiuterio-pakrovejas-whitenergy-19v-6-32a
 
 
 https://askleo.com/can_i_use_a_power_supply_with_a_higher_wattage_rating_on_my_laptop/
+
+# Repair
+
+https://www.youtube.com/watch?v=gTAUupMxT1U
