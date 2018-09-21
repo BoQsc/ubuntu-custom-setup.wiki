@@ -1,3 +1,7 @@
+## Alternative Applications list
+https://extensions.gnome.org/extension/1228/arc-menu/
+
+
 https://extensions.gnome.org/extension/800/remove-dropdown-arrows/
 
 ### Volume control
