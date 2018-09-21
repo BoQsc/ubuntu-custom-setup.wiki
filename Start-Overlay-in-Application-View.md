@@ -1,0 +1,1 @@
+https://extensions.gnome.org/extension/1198/start-overlay-in-application-view/
