@@ -1,3 +1,5 @@
+https://extensions.gnome.org/extension/800/remove-dropdown-arrows/
+
 ### Volume control
 https://extensions.gnome.org/extension/937/laine/
 
