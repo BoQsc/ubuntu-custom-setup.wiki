@@ -15,10 +15,10 @@ https://extensions.gnome.org/extension/937/laine/
 https://extensions.gnome.org/extension/756/jump-lists/
 
 ### Application list
-```
+
 https://extensions.gnome.org/extension/600/launch-new-instance/
-https://extensions.gnome.org/extension/408/new-instance-with-wheel-button/
-```
+**https://extensions.gnome.org/extension/408/new-instance-with-wheel-button/**
+
 
 https://extensions.gnome.org/extension/1122/esc-to-close-overview-from-applications-list/
 https://extensions.gnome.org/extension/1305/more-columns-in-applications-view/
