@@ -14,3 +14,4 @@ https://extensions.gnome.org/extension/1337/show-applications-instead-of-overvie
 https://extensions.gnome.org/extension/1198/start-overlay-in-application-view/
 
 ## Quality extensions, but not tested or required
+https://extensions.gnome.org/extension/1033/window-list-mod/
