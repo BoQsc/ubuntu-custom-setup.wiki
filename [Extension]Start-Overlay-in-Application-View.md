@@ -1,3 +1,6 @@
+## Extensions backup tool
+https://extensions.gnome.org/extension/1312/backup-tools/
+
 ## Alternative Applications list
 https://extensions.gnome.org/extension/1228/arc-menu/
 
