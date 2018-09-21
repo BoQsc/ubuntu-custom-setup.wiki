@@ -16,3 +16,6 @@ https://extensions.gnome.org/extension/1198/start-overlay-in-application-view/
 ## Quality extensions, but not tested or required
 https://extensions.gnome.org/extension/413/dash-hotkeys/
 https://extensions.gnome.org/extension/1033/window-list-mod/
+
+### Untested
+https://extensions.gnome.org/extension/295/switch-output-audio-devices/
