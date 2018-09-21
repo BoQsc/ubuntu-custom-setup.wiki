@@ -33,7 +33,8 @@ https://extensions.gnome.org/extension/1033/window-list-mod/
 https://extensions.gnome.org/extension/1329/app-switcher-current-workspace-first/
 
 ### Untested
-https://extensions.gnome.org/extension/295/switch-output-audio-devices/
+https://extensions.gnome.org/extension/295/switch-output-audio-devices/  
+https://extensions.gnome.org/extension/658/overview-on-startup/
 
 ## Poor Quality, but interesting
 https://extensions.gnome.org/extension/15/alternatetab/
