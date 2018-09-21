@@ -1,0 +1,1 @@
+It is possible to refresh Gnome UI using Windows Key.
