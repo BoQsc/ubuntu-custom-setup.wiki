@@ -23,3 +23,6 @@ https://extensions.gnome.org/extension/295/switch-output-audio-devices/
 
 ## Poor Quality, but interesting
 https://extensions.gnome.org/extension/15/alternatetab/
+
+### Not working
+https://extensions.gnome.org/extension/270/no-click-navigation/
