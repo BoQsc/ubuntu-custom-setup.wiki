@@ -1,1 +1,2 @@
+https://extensions.gnome.org/extension/1337/show-applications-instead-of-overview/
 https://extensions.gnome.org/extension/1198/start-overlay-in-application-view/
