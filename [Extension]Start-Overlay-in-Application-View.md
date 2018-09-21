@@ -1,3 +1,5 @@
 https://extensions.gnome.org/extension/1305/more-columns-in-applications-view/
-https://extensions.gnome.org/extension/1337/show-applications-instead-of-overview/
+https://extensions.gnome.org/extension/1337/show-applications-instead-of-overview/out 
+
+### Without animation
 https://extensions.gnome.org/extension/1198/start-overlay-in-application-view/
