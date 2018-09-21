@@ -1,3 +1,8 @@
+### Volume control
+https://extensions.gnome.org/extension/937/laine/
+
+
+### last document left click on the dash
 https://extensions.gnome.org/extension/756/jump-lists/
 
 ### Application list
