@@ -1,3 +1,4 @@
+https://extensions.gnome.org/extension/1122/esc-to-close-overview-from-applications-list/
 https://extensions.gnome.org/extension/1305/more-columns-in-applications-view/
 https://extensions.gnome.org/extension/1337/show-applications-instead-of-overview/out 
 
