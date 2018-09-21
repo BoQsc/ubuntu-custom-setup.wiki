@@ -1,3 +1,6 @@
+## Get rid of Frequent View  application list
+https://extensions.gnome.org/extension/1367/hide-frequent-view/
+
 ## Extensions backup tool
 https://extensions.gnome.org/extension/1312/backup-tools/
 
