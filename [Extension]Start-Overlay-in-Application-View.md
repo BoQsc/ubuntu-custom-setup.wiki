@@ -16,7 +16,7 @@ https://extensions.gnome.org/extension/756/jump-lists/
 
 ### Application list
 
-https://extensions.gnome.org/extension/600/launch-new-instance/
+https://extensions.gnome.org/extension/600/launch-new-instance/  
 **https://extensions.gnome.org/extension/408/new-instance-with-wheel-button/**
 
 
