@@ -7,4 +7,4 @@
 
 Synaptics Finger (281):	`after-click sensitivity releasing finger to unclick`, 50, 0
 
-Unclick sensitivty, height
+Unclick sensitivity, height
