@@ -6,3 +6,5 @@
 * **Synaptics Finger (281):	1, 50, 0** `After click, slowly lift the finger, the higher the gap between, the more sensitive it is after releasing click`
 
 Synaptics Finger (281):	`after-click sensitivity releasing finger to unclick`, 50, 0
+
+Unclick sensitivty
