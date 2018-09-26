@@ -1,0 +1,8 @@
+Top Panel extension:
+https://extensions.gnome.org/extension/898/mmod-panel/
+https://extensions.gnome.org/extension/1201/extend-panel-menu/
+
+Date/Time Rewrite
+https://extensions.gnome.org/extension/1173/datetime-format/
+https://extensions.gnome.org/extension/1462/panel-date-format/
+https://extensions.gnome.org/extension/617/fixclock/
