@@ -6,3 +6,7 @@ Date/Time Rewrite
 https://extensions.gnome.org/extension/1173/datetime-format/
 https://extensions.gnome.org/extension/1462/panel-date-format/
 https://extensions.gnome.org/extension/617/fixclock/
+
+
+Windows like arrow sub menu.
+https://extensions.gnome.org/extension/437/mylauncher/
