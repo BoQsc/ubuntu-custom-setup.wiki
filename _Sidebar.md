@@ -12,4 +12,4 @@ Windows like arrow sub menu.
 https://extensions.gnome.org/extension/437/mylauncher/
 
 Gsetting for switching keyboard layouts Alt+Shift
-gsettings set org.gnome.desktop.wm.keybindings switch-input-source "['<Super>space', '<Shift>Alt_L', '<Alt>Shift_L']"
+`gsettings set org.gnome.desktop.wm.keybindings switch-input-source "['<Super>space', '<Shift>Alt_L', '<Alt>Shift_L']"`
