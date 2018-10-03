@@ -1,1 +1,0 @@
-Firefox menu button -> Customize -> turn off title bar
