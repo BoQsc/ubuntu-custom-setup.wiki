@@ -1,1 +1,0 @@
-https://extensions.gnome.org/extension/1160/dash-to-panel/
