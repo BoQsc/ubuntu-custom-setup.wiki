@@ -1,1 +1,0 @@
-https://extensions.gnome.org/extension/723/pixel-saver/
