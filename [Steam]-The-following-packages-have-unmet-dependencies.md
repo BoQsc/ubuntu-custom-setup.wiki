@@ -9,3 +9,6 @@ sudo apt-get update
 ```
 
 And open "Ubuntu Software" search for "Steam Installer" again.
+
+## If Steam is not shown in Ubuntu Software 
+Re-enable multiverse repository
