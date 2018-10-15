@@ -17,6 +17,6 @@ sudo apt-add-repository multiverse && sudo apt-get update
 
 
 ## install ubuntu copyrighted software/restricted extras
-* sudo apt-get update && sudo apt-get install ubuntu-restricted-extras
+* sudo apt-get update && sudo apt-get -y install ubuntu-restricted-extras
 
 more about it https://askubuntu.com/questions/171026/how-to-install-all-existing-media-codecs
